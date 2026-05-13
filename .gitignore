@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Data (download from source — see README)
+data/
+
+# Model artefacts
+outputs/results/*.pkl
+
+# Presentations
+presentation.html
+presentation.pptx
